@@ -1,0 +1,49 @@
+Strict-LD clumping log (r2 < 0.001, greedy, ranked by exposure eQTL p-value; outcome-blind)
+Pairwise LD r2 from Ensembl REST 1000 Genomes phase-3 EUR (archived in strictLD_pairwise_r2.json)
+
+== SOD1 (2 candidate instruments, ranked by exposure eQTL P) ==
+  [1] rs16988435 (P_e=7.87e-17) -- RETAINED
+  [2] rs11088186 (P_e=2.54e-08) -- pruned (proxy of rs16988435)
+  -> final IV set: rs16988435
+
+== H2AZ1 (11 candidate instruments, ranked by exposure eQTL P) ==
+  [1] rs2276939 (P_e=9.08e-116) -- RETAINED
+  [2] rs6815815 (P_e=1.08e-20) -- pruned (proxy of rs2276939)
+  [3] rs78681297 (P_e=8.91e-17) -- pruned (proxy of rs2276939)
+  [4] rs78372119 (P_e=2.51e-16) -- pruned (proxy of rs2276939)
+  [5] rs11731924 (P_e=4.64e-16) -- pruned (proxy of rs2276939)
+  [6] rs142190556 (P_e=1.8e-15) -- pruned (proxy of rs2276939)
+  [7] rs62305031 (P_e=3.72e-15) -- RETAINED; vs prior kept: rs2276939: r2=0.0000
+  [8] rs7697338 (P_e=6.19e-15) -- pruned (proxy of rs62305031)
+  [9] rs4352484 (P_e=3.57e-13) -- pruned (proxy of rs62305031)
+  [10] rs10516449 (P_e=9.19e-13) -- pruned (proxy of rs2276939)
+  [11] rs117327561 (P_e=4.61e-08) -- pruned (proxy of rs62305031)
+  -> final IV set: rs2276939, rs62305031
+
+== ACAT2 (16 candidate instruments, ranked by exposure eQTL P) ==
+  [1] rs2842972 (P_e=7.69e-175) -- RETAINED
+  [2] rs59155073 (P_e=1.89e-48) -- pruned (proxy of rs2842972)
+  [3] rs117080829 (P_e=5.73e-43) -- pruned (proxy of rs2842972)
+  [4] rs80354513 (P_e=6.74e-35) -- pruned (proxy of rs2842972)
+  [5] rs9347350 (P_e=2.3e-30) -- pruned (proxy of rs2842972)
+  [6] rs13219352 (P_e=1.82e-27) -- pruned (proxy of rs2842972)
+  [7] rs12207188 (P_e=7.86e-13) -- pruned (proxy of rs2842972)
+  [8] rs67056912 (P_e=2.06e-12) -- pruned (proxy of rs2842972)
+  [9] rs118159100 (P_e=5.95e-11) -- pruned (proxy of rs2842972)
+  [10] rs77582863 (P_e=7.51e-11) -- RETAINED; vs prior kept: rs2842972: r2=0.0000
+  [11] rs111461592 (P_e=1.2e-10) -- pruned (proxy of rs2842972)
+  [12] rs4546512 (P_e=2.37e-10) -- pruned (proxy of rs2842972)
+  [13] rs12190141 (P_e=3.98e-10) -- pruned (proxy of rs2842972)
+  [14] rs11965350 (P_e=7.27e-10) -- pruned (proxy of rs2842972)
+  [15] rs9364537 (P_e=1.69e-08) -- pruned (proxy of rs77582863)
+  [16] rs9347354 (P_e=2.06e-08) -- pruned (proxy of rs2842972)
+  -> final IV set: rs2842972, rs77582863
+
+== LDHB (2 candidate instruments, ranked by exposure eQTL P) ==
+  [1] rs138560021 (P_e=5.07e-11) -- RETAINED
+  [2] rs1478290 (P_e=3.52e-09) -- RETAINED; vs prior kept: rs138560021: r2=0.0000
+  -> final IV set: rs138560021, rs1478290
+
+== EIF4G1 (1 candidate instruments, ranked by exposure eQTL P) ==
+  [1] rs76779558 (P_e=3.75e-09) -- RETAINED
+  -> final IV set: rs76779558

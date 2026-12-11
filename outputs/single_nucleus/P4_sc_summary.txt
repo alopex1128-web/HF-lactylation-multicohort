@@ -1,0 +1,156 @@
+Data: Reichart et al. 2022 DCM/ACM heart cell atlas (CELLxGENE Discover), 7 cell-type files
+Panel genes: 56 (13 panel genes + 56 DLRGs); found in the data files: 56
+Cell types with a reduced gene set (not included in the share analysis): Macrophages, Neuronal cells
+
+Nuclei / donors per cell type:
+            cell_type                                         disease n_cells n_donors
+               <char>                                          <char>   <int>    <int>
+ 1:        Adipocytes arrhythmogenic right ventricular cardiomyopathy     577        7
+ 2:        Adipocytes                          dilated cardiomyopathy     939       42
+ 3:        Adipocytes                   non-compaction cardiomyopathy       3        1
+ 4:        Adipocytes                                          normal    1057       16
+ 5:    Cardiomyocytes arrhythmogenic right ventricular cardiomyopathy   23573        8
+ 6:    Cardiomyocytes                          dilated cardiomyopathy  142946       52
+ 7:    Cardiomyocytes                   non-compaction cardiomyopathy    3074        1
+ 8:    Cardiomyocytes                                          normal  141825       18
+ 9: Endothelial cells arrhythmogenic right ventricular cardiomyopathy   14376        8
+10: Endothelial cells                          dilated cardiomyopathy   80278       52
+11: Endothelial cells                   non-compaction cardiomyopathy    2086        1
+12: Endothelial cells                                          normal   18808       18
+13:       Fibroblasts arrhythmogenic right ventricular cardiomyopathy   24077        8
+14:       Fibroblasts                          dilated cardiomyopathy   79381       52
+15:       Fibroblasts                   non-compaction cardiomyopathy    2419        1
+16:       Fibroblasts                                          normal   36939       18
+17:       Lymphocytes arrhythmogenic right ventricular cardiomyopathy    3517        8
+18:       Lymphocytes                          dilated cardiomyopathy   10218       52
+19:       Lymphocytes                   non-compaction cardiomyopathy     212        1
+20:       Lymphocytes                                          normal    2779       18
+21:       Macrophages arrhythmogenic right ventricular cardiomyopathy    9554        8
+22:       Macrophages                          dilated cardiomyopathy   38754       52
+23:       Macrophages                   non-compaction cardiomyopathy     683        1
+24:       Macrophages                                          normal    8045       18
+25:    Neuronal cells arrhythmogenic right ventricular cardiomyopathy    1284        8
+26:    Neuronal cells                          dilated cardiomyopathy    4765       52
+27:    Neuronal cells                   non-compaction cardiomyopathy     236        1
+28:    Neuronal cells                                          normal    1714       18
+            cell_type                                         disease n_cells n_donors
+               <char>                                          <char>   <int>    <int>
+
+Cell type with the largest share of each of the 13 panel genes in non-failing hearts (compared among cell types with the full gene set only):
+      gene main_cell_type share
+    <char>         <fctr> <num>
+ 1: ARGLU1 Cardiomyocytes 0.638
+ 2:  DDX17 Cardiomyocytes 0.799
+ 3: EIF4G1 Cardiomyocytes 0.714
+ 4:  H2AZ1 Cardiomyocytes 0.711
+ 5:   HLTF Cardiomyocytes 0.793
+ 6:  HMGN1 Cardiomyocytes 0.854
+ 7:  HMGN2 Cardiomyocytes 0.695
+ 8: JMJD1C Cardiomyocytes 0.760
+ 9:   LSP1    Fibroblasts 0.899
+10:   MBD2 Cardiomyocytes 0.711
+11: PPP1CC Cardiomyocytes 0.855
+12:    TPR Cardiomyocytes 0.736
+13:    WIZ Cardiomyocytes 0.784
+
+HF(DCM) versus NF: genes x cell types with FDR < 0.05 (all panel genes):
+       gene         cell_type log2FC_HF_vs_NF  padj_BH
+     <char>            <char>           <num>    <num>
+ 1:    G6PD        Adipocytes          -2.205 8.23e-03
+ 2:   HMGN2        Adipocytes           1.041 8.23e-03
+ 3:  JMJD1C        Adipocytes           0.443 8.23e-03
+ 4:     TKT        Adipocytes          -1.825 8.23e-03
+ 5:  ARGLU1    Cardiomyocytes           0.565 8.30e-05
+ 6:    BRD4    Cardiomyocytes           0.442 7.80e-04
+ 7:   DDX17    Cardiomyocytes           0.424 1.29e-04
+ 8:  DDX39A    Cardiomyocytes          -0.566 6.01e-05
+ 9:    ENO1    Cardiomyocytes          -0.431 6.27e-04
+10: GATAD2A    Cardiomyocytes           0.220 3.88e-02
+11:   H2AZ1    Cardiomyocytes          -0.349 2.79e-02
+12:    HLTF    Cardiomyocytes           0.634 6.27e-04
+13:   HMGN1    Cardiomyocytes           0.751 2.05e-05
+14:   HMGN2    Cardiomyocytes           0.641 6.24e-05
+15:   HMGN3    Cardiomyocytes          -0.459 7.77e-04
+16:  JMJD1C    Cardiomyocytes           0.252 4.71e-03
+17:    JPT2    Cardiomyocytes           0.344 7.68e-03
+18:    NCDN    Cardiomyocytes           0.327 1.65e-02
+19:    PFKM    Cardiomyocytes          -0.545 6.01e-05
+20:  SH3GL1    Cardiomyocytes           0.150 2.52e-02
+21:   STMN1    Cardiomyocytes           0.374 6.02e-03
+22:     TKT    Cardiomyocytes          -0.435 1.98e-02
+23:     WIZ    Cardiomyocytes           0.372 2.01e-02
+24:  ARGLU1 Endothelial cells           0.433 2.40e-03
+25:   DDX17 Endothelial cells           0.242 2.68e-02
+26:  DDX39A Endothelial cells          -0.820 2.18e-05
+27:    ENO1 Endothelial cells          -0.939 1.37e-05
+28:  FAM50A Endothelial cells          -0.688 7.01e-04
+29:    G6PD Endothelial cells          -0.884 8.11e-05
+30:    H1-2 Endothelial cells          -0.744 2.82e-02
+31:   H2AZ1 Endothelial cells          -0.954 8.11e-05
+32:   H2BC5 Endothelial cells          -0.883 1.78e-02
+33:   HMGA1 Endothelial cells          -1.013 4.94e-05
+34:   HMGN3 Endothelial cells          -0.628 1.37e-05
+35:  JMJD1C Endothelial cells           0.296 1.74e-03
+36:    LSP1 Endothelial cells          -0.627 2.75e-02
+37:    MBD2 Endothelial cells           0.461 1.58e-02
+38:     MBP Endothelial cells          -0.588 2.90e-02
+39:    PFKM Endothelial cells          -0.939 1.37e-05
+40:    PFN1 Endothelial cells          -1.096 1.75e-02
+41:  PPP1CC Endothelial cells          -0.234 2.23e-02
+42:   PRDX1 Endothelial cells          -0.876 9.65e-04
+43: S100A11 Endothelial cells          -1.081 3.80e-03
+44:     TKT Endothelial cells          -0.512 1.33e-03
+45:   ACAT2       Fibroblasts          -0.657 4.15e-05
+46:  ARGLU1       Fibroblasts           0.448 7.38e-04
+47:    BZW1       Fibroblasts          -0.688 3.21e-04
+48:    CCT5       Fibroblasts          -0.569 4.84e-04
+49:   DDX17       Fibroblasts           0.457 2.92e-05
+50:   DDX21       Fibroblasts          -0.712 1.18e-03
+51:  DDX39A       Fibroblasts          -1.120 2.51e-07
+52:   DDX3X       Fibroblasts          -0.265 1.20e-02
+53:  EIF4G1       Fibroblasts          -0.349 2.49e-03
+54:    ENO1       Fibroblasts          -0.843 1.63e-05
+55:  FAM50A       Fibroblasts          -0.766 8.73e-05
+56:    G6PD       Fibroblasts          -1.344 3.83e-07
+57:    H1-2       Fibroblasts          -0.810 2.89e-03
+58:   H2AZ1       Fibroblasts          -0.903 4.07e-05
+59:    HLTF       Fibroblasts           0.674 8.36e-06
+60:   HMGA1       Fibroblasts          -0.406 2.74e-02
+61:   HMGN3       Fibroblasts          -0.403 7.30e-03
+62:  HNRNPF       Fibroblasts          -0.315 5.34e-03
+63:  JMJD1C       Fibroblasts           0.399 8.36e-06
+64:    JPT1       Fibroblasts          -0.353 1.24e-03
+65:    LSP1       Fibroblasts          -0.728 8.73e-03
+66:     MBP       Fibroblasts           0.609 4.60e-03
+67:    MTA2       Fibroblasts          -0.767 2.92e-05
+68:    NOP2       Fibroblasts          -0.752 4.89e-03
+69:   NUDT5       Fibroblasts          -0.249 1.14e-02
+70:    PES1       Fibroblasts          -0.336 9.57e-03
+71:    PFKM       Fibroblasts          -0.386 2.48e-03
+72:    PFN1       Fibroblasts          -1.159 5.09e-04
+73:   PPM1G       Fibroblasts          -0.464 6.61e-05
+74:   PRDX1       Fibroblasts          -0.793 1.18e-03
+75:   PTBP1       Fibroblasts          -0.197 3.54e-02
+76: S100A11       Fibroblasts          -0.745 2.52e-02
+77:  SH3GL1       Fibroblasts          -0.365 2.07e-04
+78:     TKT       Fibroblasts          -0.705 2.92e-05
+79:    TPM4       Fibroblasts          -0.658 4.84e-04
+80:     ZYX       Fibroblasts          -0.630 3.54e-04
+81:  DDX39A       Lymphocytes          -1.181 1.37e-04
+82:    ENO1       Lymphocytes          -0.676 2.13e-02
+83:    G6PD       Lymphocytes          -1.411 2.13e-02
+84: ALDH1A1       Macrophages           0.572 1.33e-02
+85:  DDX39A       Macrophages          -1.070 2.25e-07
+86:    H1-2       Macrophages          -0.905 7.37e-03
+87:   H2BC5       Macrophages          -0.988 1.50e-02
+88:    NOP2       Macrophages          -1.386 1.16e-02
+89:    PFKM       Macrophages          -1.198 9.02e-04
+90:    PFN1       Macrophages          -0.902 5.65e-04
+91: S100A11       Macrophages          -0.920 5.65e-04
+92:    TPM4       Macrophages          -0.589 1.04e-03
+93:     MBP    Neuronal cells          -1.822 4.66e-02
+94:     TKT    Neuronal cells          -1.929 4.67e-02
+       gene         cell_type log2FC_HF_vs_NF  padj_BH
+     <char>            <char>           <num>    <num>
+
+Note: the number of DCM donors is limited, so these comparisons are exploratory; mural cells are not included by default.

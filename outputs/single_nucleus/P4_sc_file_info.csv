@@ -1,0 +1,8 @@
+cell_type,genes_in_file,gene_set
+Cardiomyocytes,32383,full
+Fibroblasts,32383,full
+Endothelial cells,32383,full
+Macrophages,3387,reduced
+Lymphocytes,32383,full
+Neuronal cells,3833,reduced
+Adipocytes,32383,full

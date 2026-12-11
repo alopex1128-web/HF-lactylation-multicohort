@@ -1,0 +1,28 @@
+"MR clumping sensitivity. Baseline = Table 5 (original clumping r2<0.1, multiplicative random-effects SE: sqrt(Q/df) applied where Q/df>1, equal to FE elsewhere); unscaled-FE baselines recomputed from S10 per-instrument effects for all 26 genes. Strict clumping at r2<0.001: PRIMARY = greedy ranked by exposure eQTL p-value (no outcome information in instrument selection); REFERENCE = ranked by outcome GWAS p-value (optimistic bound, lets outcome info into selection). 21 genes far from the boundary (unscaled-FE P 0.055-0.99) were not re-clumped under either ranking.",,,,,,,,,,,,,
+gene,Source,nIV_orig_r2<0.1,Method_baseline,beta_FE_baseline,P_FE_baseline,nIV_strict_exposureP,beta_strict_exposureP,P_strict_exposureP,kept_rsids_exposureP,nIV_strict_outcomeP,beta_strict_outcomeP,P_strict_outcomeP,kept_rsids_outcomeP
+ACAT2,S10 per-instrument effects,16,IVW (unscaled FE),-0.0353,0.017055,2,-0.0421,0.06707,rs2842972;rs77582863,4,-0.0842,0.05334,rs118159100;rs13219352;rs9347354;rs11965350
+ARGLU1,S10 per-instrument effects,3,IVW (unscaled FE),-0.0208,0.66569,not re-clumped,,,,,,,
+DDX17,S10 per-instrument effects,12,IVW (unscaled FE),-0.0009,0.95725,not re-clumped,,,,,,,
+EIF4G1,S10 per-instrument effects,1,Wald ratio,0.2894,0.025364,1,0.2894,0.02536,rs76779558,1,0.2894,0.02536,rs76779558
+GATA2,S10 per-instrument effects,3,IVW (unscaled FE),-0.0468,0.20331,not re-clumped,,,,,,,
+H2AZ1,S10 per-instrument effects,11,IVW (unscaled FE),0.0597,0.0036785,2,0.0478,0.0843,rs2276939;rs62305031,4,0.1288,0.005683,rs142190556;rs10516449;rs78372119;rs62305031
+HLTF,S10 per-instrument effects,13,IVW (unscaled FE),-0.0353,0.059325,not re-clumped,,,,,,,
+HMGN1,S10 per-instrument effects,28,IVW (unscaled FE),-0.0143,0.19444,not re-clumped,,,,,,,
+HMGN2,S10 per-instrument effects,5,IVW (unscaled FE),0.0016,0.96076,not re-clumped,,,,,,,
+JAK2,S10 per-instrument effects,17,IVW (unscaled FE),0.0002,0.99063,not re-clumped,,,,,,,
+JMJD1C,S10 per-instrument effects,1,Wald ratio,-0.1929,0.059285,not re-clumped,,,,,,,
+LDHB,S10 per-instrument effects,2,IVW (unscaled FE),0.1699,0.024698,2,0.1699,0.0247,rs138560021;rs1478290,2,0.1699,0.0247,rs1478290;rs138560021
+LRPPRC,S10 per-instrument effects,33,IVW (unscaled FE),-0.0016,0.8717,not re-clumped,,,,,,,
+LSP1,S10 per-instrument effects,9,IVW (unscaled FE),0.0054,0.81912,not re-clumped,,,,,,,
+MBD2,S10 per-instrument effects,7,IVW (unscaled FE),0.0616,0.078675,not re-clumped,,,,,,,
+NSUN2,S10 per-instrument effects,69,IVW (unscaled FE),0.0028,0.5871,not re-clumped,,,,,,,
+PFKM,S10 per-instrument effects,19,IVW (unscaled FE),-0.0227,0.16192,not re-clumped,,,,,,,
+PPP1CC,S10 per-instrument effects,3,IVW (unscaled FE),-0.0199,0.59058,not re-clumped,,,,,,,
+RB1,S10 per-instrument effects,7,IVW (unscaled FE),0.0450,0.098873,not re-clumped,,,,,,,
+SOD1,S10 per-instrument effects,2,IVW (unscaled FE),0.1718,0.011595,1,0.1773,0.02781,rs16988435,1,0.1773,0.02781,rs16988435
+STAT2,S10 per-instrument effects,9,IVW (unscaled FE),0.0135,0.52957,not re-clumped,,,,,,,
+STAT4,S10 per-instrument effects,1,Wald ratio,-0.0570,0.59092,not re-clumped,,,,,,,
+TP53,S10 per-instrument effects,2,IVW (unscaled FE),0.1236,0.054804,not re-clumped,,,,,,,
+TPR,S10 per-instrument effects,11,IVW (unscaled FE),0.0196,0.46326,not re-clumped,,,,,,,
+WARS2,S10 per-instrument effects,53,IVW (unscaled FE),-0.0040,0.50647,not re-clumped,,,,,,,
+ZNFX1,S10 per-instrument effects,11,IVW (unscaled FE),-0.0013,0.9404,not re-clumped,,,,,,,
