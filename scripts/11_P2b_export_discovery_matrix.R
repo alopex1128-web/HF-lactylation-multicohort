@@ -21,7 +21,7 @@
 #
 # Input (relative to the project folder set by DIR):
 #   M1_RDS: path to GEO_data/output/GSE57338_processed.rds
-#   data/samples_order.txt、data/group.txt、data/lrg_list_Li332.txt、reference/S1b_DLRGs_main_as_submitted.csv
+#   data/samples_order.txt, data/group.txt, data/lrg_list_Li332.txt andS1b_DLRGs_main_as_submitted.csv
 # Requires: limma, data.table
 # Output: output/P2b_M1_matrix_check.txt
 #         data/gse57338_expr_sym_M1.csv.gz (exported matrix, used by script 12)
@@ -77,3 +77,4 @@ colnames(expr) <- paste0("S", seq_len(ncol(expr)) - 1)
 out <- data.table(V1 = rownames(expr), as.data.table(round(expr, 6)))
 fwrite(out, file.path(DIR, "data", "gse57338_expr_sym_M1.csv.gz"))
 cat("\nExported data/gse57338_expr_sym_M1.csv.gz; script 12 can be run with MATRIX_FILE set to this file and LIST_MODE = \"exact\"\n")
+# 注：部分内容可能由AI生成

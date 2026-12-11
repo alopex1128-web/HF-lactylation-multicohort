@@ -19,7 +19,7 @@
 #
 # Input (relative to the project folder set by DIR):
 #   data/gse57338_expr_sym.csv.gz          expression matrix, 20254 genes x 313 samples
-#   data/group.txt                         1 = HF，0 = NF
+#   data/group.txt                         1 = HF, 0 = NF
 #   data/samples_order.txt                 GSM identifiers (written to the prediction table)
 #   data/lrg_list_Li332.txt                used with LIST_MODE = "exact"
 #   output/lrg332_harmonized_union.txt     used with LIST_MODE = "union" (script 10)
@@ -105,3 +105,4 @@ n <- nrow(pdat); b <- replicate(2000, { idx <- sample(n, replace = TRUE); if (le
 bci <- quantile(b, c(0.025, 0.975), na.rm = TRUE)
 cat(sprintf("bootstrap of frozen out-of-fold predictions (2000 patient resamples, percentile interval): %.4f to %.4f (%d valid resamples)\n", bci[1], bci[2], sum(!is.na(b))))
 data.table::fwrite(data.frame(resample = 1:2000, auc = as.numeric(b)), file.path(OUT, sprintf("nestedCV_%s_bootstrap.csv", TAG)))
+# 注：部分内容可能由AI生成
