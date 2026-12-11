@@ -7,7 +7,9 @@ Companion code for the article *Lactylation-related gene expression in heart fai
 | Folder | Content |
 |---|---|
 | `R_scripts/`, `results/`, `data/` | Main analysis pipeline (scripts M0 to M12), its result tables, and the 332-gene list |
-| `scripts/`, `inputs/`, `outputs/`, `run_logs/`, `figures/` | Re-check and sensitivity analyses added during revision (December 2026); described in `README_recheck_2026-12.md`, which is the README of Additional file 2 of the article |
+| `scripts/`, `inputs/`, `outputs/`, `run_logs/`, `figures/`, `reference/` | Re-check and sensitivity analyses added during revision (December 2026); described in `README_recheck_2026-12.md`, which is the README of Additional file 2 of the article |
+
+In this repository, `inputs/hits_heart_lv.tsv` (37 MB) is stored as `inputs/hits_heart_lv.zip` because of the upload limit of the web interface; decompress it before running script 08.
 
 The re-check scripts either revise one script of the main pipeline or were added for a specific re-check; the header of each script states which applies. Where results differ, the article reports the re-check results.
 
@@ -65,3 +67,9 @@ Each script is self-contained and idempotent. Set the `DIR` variable at the top 
 ## Citation
 
 If you use this code, please cite the paper and the underlying public resources (GEO, eQTLGen, HERMES/GWAS Catalog, eQTL Catalogue, GTEx).
+
+## License
+
+MIT
+
+> 注：部分内容可能由AI生成
