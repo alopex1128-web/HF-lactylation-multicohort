@@ -1,0 +1,77 @@
+Matrix: data/gse57338_expr_sym.csv.gz  (archived matrix; symbols matched through the harmonized union list)
+List file: ./data/lrg332_harmonized_union.txt
+List symbols matched in the matrix: 316
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5  Surrogate variables estimated (method of Buja and Eyuboglu, at most 15): 15
+        SV variance_explained_by_group
+    <char>                       <num>
+ 1:    SV1                3.917867e-33
+ 2:    SV2                1.259440e-32
+ 3:    SV3                1.233704e-32
+ 4:    SV4                5.512238e-33
+ 5:    SV5                1.008848e-32
+ 6:    SV6                7.234785e-33
+ 7:    SV7                1.164172e-32
+ 8:    SV8                8.713500e-33
+ 9:    SV9                7.546891e-33
+10:   SV10                6.788608e-34
+11:   SV11                3.227778e-32
+12:   SV12                2.151186e-33
+13:   SV13                6.006826e-33
+14:   SV14                4.687967e-32
+15:   SV15                4.435533e-32
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5  Full cohort, without surrogate variables: 56 DLRGs
+Full cohort, with 15 surrogate variables: 56 DLRGs; shared 56; same direction among shared 100.0%
+      gene logFC_noSV FDR_noSV logFC_withSV FDR_withSV
+    <char>      <num>    <num>        <num>      <num>
+ 1:   HLTF      0.543  7.8e-40        0.543    4.6e-80
+ 2: EIF4G1     -0.320  5.9e-32       -0.320    9.7e-70
+ 3:    TPR      0.245  3.6e-32        0.245    5.9e-59
+ 4: ARGLU1      0.271  4.7e-25        0.271    8.1e-58
+ 5: PPP1CC     -0.283  1.6e-22       -0.283    3.6e-54
+ 6:    WIZ     -0.290  1.0e-31       -0.290    1.4e-48
+ 7:   MBD2     -0.268  1.3e-28       -0.268    3.0e-48
+ 8:   LSP1      0.388  2.7e-21        0.388    2.1e-43
+ 9:  DDX17      0.213  9.1e-25        0.213    2.2e-36
+10: JMJD1C      0.226  2.8e-19        0.226    4.5e-36
+11:  HMGN1      0.251  1.1e-22        0.251    1.0e-35
+12:  HMGN2      0.328  3.4e-25        0.328    5.9e-28
+
+Nested cross-validation without surrogate variables
+  fold  1: surrogate variables  0 | DLRGs screened 56 | genes in the model 11
+  fold  2: surrogate variables  0 | DLRGs screened 57 | genes in the model 11
+  fold  3: surrogate variables  0 | DLRGs screened 58 | genes in the model 13
+  fold  4: surrogate variables  0 | DLRGs screened 53 | genes in the model 13
+  fold  5: surrogate variables  0 | DLRGs screened 58 | genes in the model 11
+  fold  6: surrogate variables  0 | DLRGs screened 59 | genes in the model 12
+  fold  7: surrogate variables  0 | DLRGs screened 57 | genes in the model 13
+  fold  8: surrogate variables  0 | DLRGs screened 57 | genes in the model 11
+  fold  9: surrogate variables  0 | DLRGs screened 56 | genes in the model 12
+  fold 10: surrogate variables  0 | DLRGs screened 55 | genes in the model 12
+
+Nested cross-validation with surrogate variables in the screening step
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  1: surrogate variables 15 | DLRGs screened 56 | genes in the model 11
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  2: surrogate variables 15 | DLRGs screened 57 | genes in the model 11
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  3: surrogate variables 15 | DLRGs screened 58 | genes in the model 13
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  4: surrogate variables 15 | DLRGs screened 53 | genes in the model 13
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  5: surrogate variables 15 | DLRGs screened 58 | genes in the model 11
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  6: surrogate variables 15 | DLRGs screened 59 | genes in the model 12
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  7: surrogate variables 15 | DLRGs screened 57 | genes in the model 13
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  8: surrogate variables 15 | DLRGs screened 57 | genes in the model 11
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold  9: surrogate variables 15 | DLRGs screened 56 | genes in the model 12
+Number of significant surrogate variables is:  15 
+Iteration (out of 5 ):1  2  3  4  5    fold 10: surrogate variables 15 | DLRGs screened 55 | genes in the model 12
+
+Pooled held-out AUC: without surrogate variables 0.9695; with surrogate variables 0.9695
+Bootstrap interval of the AUC with surrogate variables (2000 resamples of held-out predictions): 0.9457 to 0.9885
+done

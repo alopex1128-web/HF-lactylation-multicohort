@@ -1,0 +1,10 @@
+DLRGs: 56 | etiology: NF 136, idiopathic dilated CMP 82, ischemic 95 
+CIBERSORT lineage sums, median: 0.261 0.244 0.07 0.322 
+
+Concordance of direction with the cardiomyocyte single-nucleus estimate (n = 56 testable genes):
+  bulk_logFC           37/56 (66%)
+  comp_adj_logFC       37/56 (66%)
+  vs_low_infl_logFC    37/56 (66%)
+  vs_high_infl_logFC   37/56 (66%)
+Of the 56 DLRGs: significant (FDR < 0.05) unadjusted 56, after adjustment for immune composition 56, HF vs low-inflammation donors 52, HF vs high-inflammation donors 56
+DONE

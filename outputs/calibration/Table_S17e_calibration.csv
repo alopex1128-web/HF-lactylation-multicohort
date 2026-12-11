@@ -1,0 +1,39 @@
+cohort,scale,bin,n,events,mean_predicted,observed_proportion
+GSE57338,model probability,1,32,0,0.1423,0
+GSE57338,model probability,2,31,1,0.2468,0.03226
+GSE57338,model probability,3,31,1,0.3408,0.03226
+GSE57338,model probability,4,31,2,0.4574,0.06452
+GSE57338,model probability,5,32,22,0.5997,0.6875
+GSE57338,model probability,6,31,29,0.6939,0.9355
+GSE57338,model probability,7,31,31,0.7304,1
+GSE57338,model probability,8,31,30,0.7727,0.9677
+GSE57338,model probability,9,31,30,0.8078,0.9677
+GSE57338,model probability,10,32,31,0.8658,0.9688
+GSE57338,model probability,calibration slope,313,177,,3.784
+GSE57338,model probability,calibration intercept,313,177,,-0.9252
+GSE5406,model probability,1,42,27,0.297,0.6429
+GSE5406,model probability,2,42,42,0.5208,1
+GSE5406,model probability,3,42,41,0.6115,0.9762
+GSE5406,model probability,4,42,42,0.6819,1
+GSE5406,model probability,5,42,42,0.7507,1
+GSE5406,model probability,calibration slope,210,194,,2.813
+GSE5406,model probability,calibration intercept,210,194,,3.594
+GSE5406,within-cohort z-score,1,42,,-3.714,0.6429
+GSE5406,within-cohort z-score,2,42,,-0.6188,1
+GSE5406,within-cohort z-score,3,42,,0.4717,0.9762
+GSE5406,within-cohort z-score,4,42,,1.392,1
+GSE5406,within-cohort z-score,5,42,,2.469,1
+GSE5406,within-cohort z-score,calibration slope,210,194,,1.081
+GSE5406,within-cohort z-score,calibration intercept,210,194,,4.548
+GSE116250,model probability,1,16,3,0.001074,0.1875
+GSE116250,model probability,2,16,16,0.005104,1
+GSE116250,model probability,3,16,15,0.0104,0.9375
+GSE116250,model probability,4,16,16,0.01965,1
+GSE116250,model probability,calibration slope,64,50,,2.05
+GSE116250,model probability,calibration intercept,64,50,,13.08
+GSE116250,within-cohort z-score,1,16,,-4.952,0.25
+GSE116250,within-cohort z-score,2,16,,0.07585,0.875
+GSE116250,within-cohort z-score,3,16,,1.697,1
+GSE116250,within-cohort z-score,4,16,,3.179,1
+GSE116250,within-cohort z-score,calibration slope,64,50,,0.6564
+GSE116250,within-cohort z-score,calibration intercept,64,50,,1.979

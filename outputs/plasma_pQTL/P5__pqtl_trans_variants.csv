@@ -1,0 +1,7 @@
+gene,n_instruments,n_cis,n_trans_removed,trans_loci
+ALDOA,3,0,3,19
+HMGN1,10,0,10,3;19
+JAK2,16,0,16,17;4;3;10;5
+LDHB,5,0,5,19
+LRPPRC,14,0,14,3;14
+TP53,2,0,2,17;5

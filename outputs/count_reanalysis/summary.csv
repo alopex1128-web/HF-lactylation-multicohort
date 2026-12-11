@@ -1,0 +1,8 @@
+"item","RPKM_limma_trend","counts_limma_voom"
+"DE genes DCM vs NF (FDR < 0.05, |log2FC| > 0.2)",6751,7110
+"DE genes ICM vs NF",8051,6786
+"DLRGs replicating in DCM",19,34
+"DLRGs replicating in ICM",14,18
+"AUC DCM vs NF",0.971,0.983
+"AUC ICM vs NF",0.901,0.907
+"AUC HF vs NF",0.953,0.963

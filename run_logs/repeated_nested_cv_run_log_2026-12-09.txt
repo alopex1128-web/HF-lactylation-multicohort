@@ -1,0 +1,109 @@
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed 42: pooled AUC 0.9721 (DeLong 0.952-0.992) | fold AUC 0.921-1.000 | DLRG 52-57 | model genes 11-14 | 2026-12-09 20:00:12
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  1: pooled AUC 0.9710 (DeLong 0.950-0.992) | fold AUC 0.863-1.000 | DLRG 54-58 | model genes 11-14 | 2026-12-09 20:00:35
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  2: pooled AUC 0.9735 (DeLong 0.952-0.995) | fold AUC 0.915-1.000 | DLRG 54-57 | model genes 11-14 | 2026-12-09 20:00:58
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  3: pooled AUC 0.9742 (DeLong 0.954-0.994) | fold AUC 0.914-1.000 | DLRG 53-59 | model genes 12-14 | 2026-12-09 20:01:22
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  4: pooled AUC 0.9718 (DeLong 0.951-0.992) | fold AUC 0.921-1.000 | DLRG 50-59 | model genes 10-14 | 2026-12-09 20:01:45
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  5: pooled AUC 0.9722 (DeLong 0.952-0.993) | fold AUC 0.933-1.000 | DLRG 52-58 | model genes 11-14 | 2026-12-09 20:02:07
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  6: pooled AUC 0.9741 (DeLong 0.954-0.994) | fold AUC 0.910-1.000 | DLRG 52-58 | model genes 12-16 | 2026-12-09 20:02:31
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  7: pooled AUC 0.9714 (DeLong 0.951-0.992) | fold AUC 0.938-1.000 | DLRG 53-57 | model genes 10-13 | 2026-12-09 20:02:54
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  8: pooled AUC 0.9744 (DeLong 0.956-0.993) | fold AUC 0.924-1.000 | DLRG 52-59 | model genes 11-14 | 2026-12-09 20:03:17
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+seed  9: pooled AUC 0.9739 (DeLong 0.954-0.994) | fold AUC 0.900-1.000 | DLRG 51-57 | model genes 11-14 | 2026-12-09 20:03:40
+   seed min_case_per_fold max_case_per_fold min_control_per_fold
+1    42                15                20                   11
+2     1                14                24                    7
+3     2                14                22                    9
+4     3                13                24                    8
+5     4                14                23                    8
+6     5                14                21                   10
+7     6                14                24                    7
+8     7                13                21                   10
+9     8                13                22                    9
+10    9                13                22                    9
+   max_control_per_fold pooled_auc delong_lo delong_hi min_fold_auc
+1                    16     0.9721    0.9517    0.9924       0.9208
+2                    18     0.9710    0.9498    0.9923       0.8631
+3                    18     0.9735    0.9524    0.9946       0.9145
+4                    18     0.9742    0.9540    0.9944       0.9137
+5                    18     0.9718    0.9513    0.9924       0.9211
+6                    17     0.9722    0.9516    0.9928       0.9328
+7                    17     0.9741    0.9544    0.9939       0.9102
+8                    18     0.9714    0.9507    0.9920       0.9375
+9                    19     0.9744    0.9558    0.9930       0.9242
+10                   18     0.9739    0.9542    0.9936       0.9000
+   max_fold_auc dlrg_min dlrg_max model_min model_max
+1             1       52       57        11        14
+2             1       54       58        11        14
+3             1       54       57        11        14
+4             1       53       59        12        14
+5             1       50       59        10        14
+6             1       52       58        11        14
+7             1       52       58        12        16
+8             1       53       57        10        13
+9             1       52       59        11        14
+10            1       51       57        11        14
+bootstrap of frozen seed-42 predictions (2000 patient resamples, percentile interval): 0.951 to 0.990 (2000 valid resamples)
+
+across 10 partitionings: pooled AUC mean 0.9729, SD 0.0013, range 0.9710-0.9744
+genes selected in at least 50% of the 100 training folds:
+   gene selection_frequency
+  H2AZ1                1.00
+   HLTF                1.00
+  HMGN2                1.00
+   LSP1                1.00
+   MBD2                1.00
+    WIZ                1.00
+ EIF4G1                0.99
+ PPP1CC                0.99
+    TPR                0.99
+ ARGLU1                0.95
+  HMGN1                0.95
+  DDX17                0.68
+ JMJD1C                0.53
+
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: Debian GNU/Linux 13 (trixie)
+
+Matrix products: default
+BLAS/LAPACK: <R library>/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8    LC_NUMERIC=C        LC_TIME=C          
+ [4] LC_COLLATE=C        LC_MONETARY=C       LC_MESSAGES=C      
+ [7] LC_PAPER=C          LC_NAME=C           LC_ADDRESS=C       
+[10] LC_TELEPHONE=C      LC_MEASUREMENT=C    LC_IDENTIFICATION=C
+
+time zone: Asia/Shanghai
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] pROC_1.19.1  glmnet_5.0   Matrix_1.7-6 limma_3.68.5
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.5.3   tools_4.5.3      survival_3.8-12  Rcpp_1.1.2      
+ [5] splines_4.5.3    codetools_0.2-20 grid_4.5.3       iterators_1.0.14
+ [9] foreach_1.5.2    shape_1.4.6.1    lattice_0.23-1   statmod_1.5.2   
+DONE

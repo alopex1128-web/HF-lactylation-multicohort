@@ -1,0 +1,29 @@
+cell_type,disease,n_cells,n_donors,n_donors_min20
+Adipocytes,arrhythmogenic right ventricular cardiomyopathy,577,7,4
+Adipocytes,dilated cardiomyopathy,939,42,15
+Adipocytes,non-compaction cardiomyopathy,3,1,
+Adipocytes,normal,1057,16,11
+Cardiomyocytes,arrhythmogenic right ventricular cardiomyopathy,23573,8,8
+Cardiomyocytes,dilated cardiomyopathy,142946,52,52
+Cardiomyocytes,non-compaction cardiomyopathy,3074,1,1
+Cardiomyocytes,normal,141825,18,18
+Endothelial cells,arrhythmogenic right ventricular cardiomyopathy,14376,8,8
+Endothelial cells,dilated cardiomyopathy,80278,52,52
+Endothelial cells,non-compaction cardiomyopathy,2086,1,1
+Endothelial cells,normal,18808,18,18
+Fibroblasts,arrhythmogenic right ventricular cardiomyopathy,24077,8,8
+Fibroblasts,dilated cardiomyopathy,79381,52,52
+Fibroblasts,non-compaction cardiomyopathy,2419,1,1
+Fibroblasts,normal,36939,18,18
+Lymphocytes,arrhythmogenic right ventricular cardiomyopathy,3517,8,8
+Lymphocytes,dilated cardiomyopathy,10218,52,47
+Lymphocytes,non-compaction cardiomyopathy,212,1,1
+Lymphocytes,normal,2779,18,17
+Macrophages,arrhythmogenic right ventricular cardiomyopathy,9554,8,8
+Macrophages,dilated cardiomyopathy,38754,52,51
+Macrophages,non-compaction cardiomyopathy,683,1,1
+Macrophages,normal,8045,18,18
+Neuronal cells,arrhythmogenic right ventricular cardiomyopathy,1284,8,7
+Neuronal cells,dilated cardiomyopathy,4765,52,45
+Neuronal cells,non-compaction cardiomyopathy,236,1,1
+Neuronal cells,normal,1714,18,18

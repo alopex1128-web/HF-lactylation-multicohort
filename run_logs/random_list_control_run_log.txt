@@ -1,0 +1,52 @@
+file rows: 332 | unique symbols: 330 | measurable: 308 | pool: 19689 
+curated list (measurable symbols):
+  pooled_auc dlrg_min dlrg_max fold_auc_min fold_auc_max
+1  0.9720837       52       57    0.9208333            1
+curated, outcome-stratified outer folds:
+  pooled_auc dlrg_min dlrg_max fold_auc_min fold_auc_max
+1  0.9742439       52       59    0.9321267            1
+random list  1: AUC 0.9691 | screened 46-50 | fold AUC 0.930-1.000 | 2026-12-09 17:45:55
+random list  2: AUC 0.9746 | screened 44-51 | fold AUC 0.934-1.000 | 2026-12-09 17:46:32
+random list  3: AUC 0.9694 | screened 37-41 | fold AUC 0.908-1.000 | 2026-12-09 17:47:13
+random list  4: AUC 0.9699 | screened 40-51 | fold AUC 0.946-1.000 | 2026-12-09 17:47:51
+random list  5: AUC 0.9667 | screened 50-60 | fold AUC 0.934-1.000 | 2026-12-09 17:48:28
+random list  6: AUC 0.9698 | screened 39-43 | fold AUC 0.877-1.000 | 2026-12-09 17:49:06
+random list  7: AUC 0.9692 | screened 44-50 | fold AUC 0.908-1.000 | 2026-12-09 17:49:43
+random list  8: AUC 0.9648 | screened 52-55 | fold AUC 0.899-1.000 | 2026-12-09 17:50:20
+random list  9: AUC 0.9682 | screened 53-58 | fold AUC 0.886-1.000 | 2026-12-09 17:50:44
+random list 10: AUC 0.9688 | screened 54-59 | fold AUC 0.873-1.000 | 2026-12-09 17:51:10
+random list 11: AUC 0.9673 | screened 51-56 | fold AUC 0.882-1.000 | 2026-12-09 17:51:33
+random list 12: AUC 0.9677 | screened 43-50 | fold AUC 0.912-1.000 | 2026-12-09 17:51:54
+random list 13: AUC 0.9504 | screened 57-62 | fold AUC 0.875-1.000 | 2026-12-09 17:52:20
+random list 14: AUC 0.9808 | screened 54-60 | fold AUC 0.943-1.000 | 2026-12-09 17:52:42
+random list 15: AUC 0.9752 | screened 59-63 | fold AUC 0.912-1.000 | 2026-12-09 17:53:04
+random list 16: AUC 0.9682 | screened 49-53 | fold AUC 0.910-1.000 | 2026-12-09 17:53:26
+random list 17: AUC 0.9674 | screened 52-56 | fold AUC 0.939-1.000 | 2026-12-09 17:53:49
+random list 18: AUC 0.9671 | screened 51-55 | fold AUC 0.934-1.000 | 2026-12-09 17:54:12
+random list 19: AUC 0.9614 | screened 52-57 | fold AUC 0.908-1.000 | 2026-12-09 17:54:34
+random list 20: AUC 0.9700 | screened 47-58 | fold AUC 0.908-1.000 | 2026-12-09 17:54:56
+random list 21: AUC 0.9613 | screened 44-47 | fold AUC 0.877-1.000 | 2026-12-09 17:55:21
+random list 22: AUC 0.9495 | screened 47-52 | fold AUC 0.860-1.000 | 2026-12-09 17:55:47
+random list 23: AUC 0.9661 | screened 54-58 | fold AUC 0.821-1.000 | 2026-12-09 17:56:10
+random list 24: AUC 0.9708 | screened 55-60 | fold AUC 0.879-1.000 | 2026-12-09 17:56:32
+random list 25: AUC 0.9697 | screened 41-44 | fold AUC 0.908-1.000 | 2026-12-09 17:56:55
+random list 26: AUC 0.9749 | screened 37-43 | fold AUC 0.912-1.000 | 2026-12-09 17:57:19
+random list 27: AUC 0.9724 | screened 49-54 | fold AUC 0.883-1.000 | 2026-12-09 17:57:44
+random list 28: AUC 0.9607 | screened 47-52 | fold AUC 0.921-1.000 | 2026-12-09 17:58:06
+random list 29: AUC 0.9675 | screened 50-54 | fold AUC 0.917-1.000 | 2026-12-09 17:58:29
+random list 30: AUC 0.9651 | screened 51-56 | fold AUC 0.917-1.000 | 2026-12-09 17:58:52
+random list 31: AUC 0.9731 | screened 48-52 | fold AUC 0.929-1.000 | 2026-12-09 17:59:15
+random list 32: AUC 0.9739 | screened 45-50 | fold AUC 0.917-1.000 | 2026-12-09 17:59:37
+random list 33: AUC 0.9669 | screened 38-42 | fold AUC 0.899-1.000 | 2026-12-09 18:00:04
+random list 34: AUC 0.9715 | screened 47-53 | fold AUC 0.900-1.000 | 2026-12-09 18:00:28
+random list 35: AUC 0.9640 | screened 55-60 | fold AUC 0.904-1.000 | 2026-12-09 18:00:51
+random list 36: AUC 0.9622 | screened 41-44 | fold AUC 0.925-1.000 | 2026-12-09 18:01:17
+random list 37: AUC 0.9747 | screened 45-52 | fold AUC 0.904-1.000 | 2026-12-09 18:01:40
+random list 38: AUC 0.9730 | screened 38-46 | fold AUC 0.899-1.000 | 2026-12-09 18:02:04
+random list 39: AUC 0.9713 | screened 50-57 | fold AUC 0.890-1.000 | 2026-12-09 18:02:28
+random list 40: AUC 0.9616 | screened 43-47 | fold AUC 0.887-1.000 | 2026-12-09 18:02:54
+
+40 random lists of 307 non-LRG genes: AUC mean 0.9679, SD 0.0060, range 0.9495-0.9808 | lists with AUC >= curated: 9/40 | paired difference mean -0.0042 (range -0.0226 to 0.0087)
+DONE
+
+[Note added 9 December 2026: the summary line above says '307 non-LRG genes'; the lists had 308 genes each (n_list column of Table S24 and the first line of this log: measurable = 308). The label was a typing error in the print statement, which is corrected in the script.]

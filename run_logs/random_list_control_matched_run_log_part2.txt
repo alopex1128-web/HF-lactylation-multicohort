@@ -1,0 +1,29 @@
+file rows: 332 | unique symbols: 330 | measurable: 308 | pool: 19689 
+curated genes per mean x variance bin:
+
+11 12 14 15 21 22 23 24 25 31 32 33 34 35 41 42 43 44 45 51 52 53 54 55 
+ 3  4  2  3  2  4  2  6  4  6  6  7 10  5 14 12 25 16 13 40 43 34 29 18 
+pool genes per bin:
+
+  11   12   13   14   15   21   22   23   24   25   31   32   33   34   35   41 
+2173  868  444  290  212  642 1114  850  713  662  265  710  927  976 1088  301 
+  42   43   44   45   51   52   53   54   55 
+ 614  954 1007 1043  553  624  757  950  952 
+curated: nested CV AUC 0.9721 | GSE5406 AUC 0.9652 | GSE116250 (DCM vs NF) AUC 0.9768 | screened 56
+matched list 110: nested AUC 0.9665 | GSE5406 0.8982 | GSE116250 0.9846 | 2026-12-09 22:46:02
+matched list 120: nested AUC 0.9738 | GSE5406 0.9217 | GSE116250 0.7780 | 2026-12-09 22:53:14
+matched list 130: nested AUC 0.9693 | GSE5406 0.8824 | GSE116250 0.6757 | 2026-12-09 23:00:26
+matched list 140: nested AUC 0.9655 | GSE5406 0.9530 | GSE116250 0.9189 | 2026-12-09 23:07:58
+matched list 150: nested AUC 0.9643 | GSE5406 0.9362 | GSE116250 0.8784 | 2026-12-09 23:16:18
+matched list 160: nested AUC 0.9592 | GSE5406 0.9604 | GSE116250 0.8591 | 2026-12-09 23:23:29
+matched list 170: nested AUC 0.9656 | GSE5406 0.8280 | GSE116250 0.9402 | 2026-12-09 23:30:48
+matched list 180: nested AUC 0.9766 | GSE5406 0.9420 | GSE116250 0.9112 | 2026-12-09 23:38:58
+matched list 190: nested AUC 0.9599 | GSE5406 0.8608 | GSE116250 0.9382 | 2026-12-09 23:46:12
+matched list 200: nested AUC 0.9642 | GSE5406 0.7361 | GSE116250 0.8861 | 2026-12-09 23:55:26
+
+200 expression- and variance-matched random lists
+  nested CV AUC:        mean 0.9692, SD 0.0066, range 0.9482-0.9823, lists >= curated 32/N, paired diff mean -0.0029 (range -0.0239 to 0.0103)
+  GSE5406 AUC:         mean 0.8870, SD 0.0814, range 0.5973-0.9842, lists >= curated 8/N, paired diff mean -0.0782 (range -0.3679 to 0.0190)
+  GSE116250 DCM AUC:   mean 0.8600, SD 0.1134, range 0.5290-1.0000, lists >= curated 16/N, paired diff mean -0.1168 (range -0.4479 to 0.0232)
+NA external AUCs (fewer than two list genes shared): 0 0 
+DONE

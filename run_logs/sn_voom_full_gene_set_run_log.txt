@@ -1,0 +1,20 @@
+
+cardiomyocytes: DCM 52, NF 18 donors; genes 29481, kept by filterByExpr 19898
+calcNormFactors has been renamed to normLibSizes
+  DLRGs tested 56 of 56 (removed by the expression filter: )
+  FDR < 0.05: voom full gene set 27 | BH over the 56 tested DLRGs only: 27 | Wilcoxon (all-gene library size) 19
+  panel genes: voom significant 8/13 (ARGLU1, DDX17, H2AZ1, HLTF, HMGN1, HMGN2, PPP1CC, WIZ); same sign as the Wilcoxon difference for all tested DLRGs in 50/56
+
+fibroblasts: DCM 52, NF 18 donors; genes 28682, kept by filterByExpr 15447
+calcNormFactors has been renamed to normLibSizes
+  DLRGs tested 53 of 56 (removed by the expression filter: HMGA1, LCP1, NOP2)
+  FDR < 0.05: voom full gene set 35 | BH over the 56 tested DLRGs only: 35 | Wilcoxon (all-gene library size) 34
+  panel genes: voom significant 7/13 (ARGLU1, DDX17, EIF4G1, H2AZ1, HLTF, JMJD1C, LSP1); same sign as the Wilcoxon difference for all tested DLRGs in 51/53
+
+endothelial: DCM 52, NF 18 donors; genes 28059, kept by filterByExpr 13192
+calcNormFactors has been renamed to normLibSizes
+  DLRGs tested 49 of 56 (removed by the expression filter: G6PD, H2BC5, HMGA1, LCP1, LSP1, NCDN, NOP2)
+  FDR < 0.05: voom full gene set 17 | BH over the 56 tested DLRGs only: 17 | Wilcoxon (all-gene library size) 17
+  panel genes: voom significant 5/13 (ARGLU1, DDX17, H2AZ1, JMJD1C, MBD2); same sign as the Wilcoxon difference for all tested DLRGs in 45/49
+
+DONE

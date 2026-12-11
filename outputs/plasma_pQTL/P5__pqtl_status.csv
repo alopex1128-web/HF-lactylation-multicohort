@@ -1,0 +1,32 @@
+gene,pqtl_id,trait,status
+ALDOA,prot-a-77,Fructose-bisphosphate aldolase A,no_cis_instrument
+CALR,prot-a-344,Calreticulin,no_instrument
+H2AZ1,prot-a-1304,Histone H2A.z,no_instrument
+HMGN1,prot-a-1357,Non-histone chromosomal protein HMG-14,no_cis_instrument
+JAK2,prot-a-1598,Tyrosine-protein kinase JAK2,no_cis_instrument
+LDHB,prot-a-1715,L-lactate dehydrogenase B chain,no_cis_instrument
+LRPPRC,prot-a-1783,"Leucine-rich PPR motif-containing protein, mitochondrial",no_cis_instrument
+RB1,prot-a-2496,Retinoblastoma-associated protein,no_instrument
+TP53,prot-a-3080,Cellular tumor antigen p53,no_cis_instrument
+ACAT2,,,no_dataset_in_resource
+ARGLU1,,,no_dataset_in_resource
+BRD4,,,no_dataset_in_resource
+DDX17,,,no_dataset_in_resource
+EIF4G1,,,no_dataset_in_resource
+GATA2,,,no_dataset_in_resource
+HBB,,,no_dataset_in_resource
+HLTF,,,no_dataset_in_resource
+HMGN2,,,no_dataset_in_resource
+JMJD1C,,,no_dataset_in_resource
+LSP1,,,no_dataset_in_resource
+MBD2,,,no_dataset_in_resource
+NSUN2,,,no_dataset_in_resource
+PFKM,,,no_dataset_in_resource
+PPP1CC,,,no_dataset_in_resource
+SOD1,,,no_dataset_in_resource
+STAT2,,,no_dataset_in_resource
+STAT4,,,no_dataset_in_resource
+TPR,,,no_dataset_in_resource
+WARS2,,,no_dataset_in_resource
+WIZ,,,no_dataset_in_resource
+ZNFX1,,,no_dataset_in_resource

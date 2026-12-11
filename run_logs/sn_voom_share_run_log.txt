@@ -1,0 +1,24 @@
+# NOTE (11 December 2026): the count-share part of this log (Table S21g) was rerun with version 2 of script 17a (nuclei labelled unknown excluded).
+# The voom results printed below come from the earlier analysis of the 56 DLRGs only and are superseded by sn_voom_full_gene_set_run_log.txt
+# (scripts 17c and 17d), which is the source of Table S21f.
+DLRGs with counts per file:
+   Cardiomyocytes       Fibroblasts Endothelial cells       Macrophages 
+               56                56                56                12 
+      Lymphocytes    Neuronal cells        Adipocytes       Mural cells 
+               56                10                56                19 
+genes: 56 | NF donors per type: 18 18 18 18 17 18 11 18 
+Published shares recomputed from the pseudobulk counts (five files with the full gene set): max abs difference 0.0014 (gene DDX21, cell type Adipocytes), mean 0.00016
+Panel genes with a cardiomyocyte share of at least 50%: five complete types 12/13 (range 0.07-0.86), mural file added 12/13
+Cardiomyocyte share with the mural file added, panel genes with counts in that file: H2AZ1 0.71 -> 0.61
+
+Cardiomyocytes: DCM 52, NF 18 donors, 56 genes
+  DLRGs with FDR < 0.05: voom 27 | Wilcoxon recomputed 19 | Wilcoxon published 19 | same sign voom vs Wilcoxon 52/56 | max |published - recomputed difference| 0.0000
+
+Fibroblasts: DCM 52, NF 18 donors, 56 genes
+  DLRGs with FDR < 0.05: voom 35 | Wilcoxon recomputed 36 | Wilcoxon published 36 | same sign voom vs Wilcoxon 54/56 | max |published - recomputed difference| 0.0000
+
+Endothelial cells: DCM 52, NF 18 donors, 56 genes
+  DLRGs with FDR < 0.05: voom 23 | Wilcoxon recomputed 21 | Wilcoxon published 21 | same sign voom vs Wilcoxon 51/56 | max |published - recomputed difference| 0.0000
+
+Cardiomyocytes, 13 panel genes: FDR < 0.05 in voom 9/13, in the published Wilcoxon test 8/13; same sign 13/13
+DONE

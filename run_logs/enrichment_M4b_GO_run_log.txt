@@ -1,0 +1,81 @@
+# NOTE (11 December 2026): the KEGG comparison in this log stopped with an error while clusterProfiler tried to download its cache index (SSL connect error).
+# It was repeated as script 07b; the KEGG rows of Table S4b come from that second run (outputs/enrichment/KEGG_second_machine_run/).
+# The GO results of this log (Tables S18 and S18b) are complete and unchanged.
+
+> # ==============================================================================
+> # M4b_enrichment_LRGbackground.R | GO / KEGG enrichment of the 56 DLRGs against explicit backgrounds
+> # ------------------------------------------------------------------------------
+> # Why: the review asked that GO/KEGG be repeated with one annotation version and explicit universes,
+> #   and that the LRG list itself be offered as background (same method as the whole-transcriptome run).
+> # Two backgrounds are run with the same clusterProfiler/KEGG release:
+> #   (A) all expressed genes of the discovery cohort with Entrez mapping (as in the manuscript)
+> #   (B) the 330 unique symbols of the 332-gene LRG list with Entrez mapping
+> # Inputs: output/GSE57338_HFvsNF_all.csv (01 v2), output/GSE57338_DLRGs.csv (01 v2), lrg332.txt (DIR)
+> # Outputs: M4b_GO_<branch>_<background>.csv (full tested lists, BH as computed by clusterProfiler),
+> #          M4b_KEGG_<background>.csv, M4b_KEGG_S4_BH_recheck.csv (BH recomputed over all tested pathways)
+> # Runtime: 5-15 min (KEGG REST download); needs internet access for KEGG.
+> # ==============================================================================
+> suppressPackageStartupMessages({ library(clusterProfiler); library(org.Hs.eg.db) })
+> DIR <- "<project folder>"; OUT <- file.path(DIR, "output")
+> tt <- read.csv(file.path(OUT, "GSE57338_HFvsNF_all.csv"), check.names = FALSE)
+> dl <- read.csv(file.path(OUT, "GSE57338_DLRGs.csv"), check.names = FALSE)
+> lrg <- unique(toupper(trimws(readLines(file.path(DIR, "lrg332.txt"), warn = FALSE)))); lrg <- lrg[nzchar(lrg)]
+> gcol <- if (".gid" %in% names(dl)) ".gid" else names(dl)[ncol(dl)]
+> fg_sym <- unique(toupper(as.character(dl[[gcol]])))
+> to_entrez <- function(syms) {
++   s <- unique(toupper(syms)); m <- suppressWarnings(AnnotationDbi::select(org.Hs.eg.db, keys = s, keytype = "SYMBOL", columns = "ENTREZID"))
++   unique(m$ENTREZID[!is.na(m$ENTREZID)])
++ }
+> fg <- to_entrez(fg_sym)
+'select()' returned 1:1 mapping between keys and columns
+> uni_A <- to_entrez(toupper(tt[[if (".gid" %in% names(tt)) ".gid" else names(tt)[ncol(tt)]]]))
+'select()' returned 1:many mapping between keys and columns
+> uni_B <- to_entrez(lrg)
+'select()' returned 1:1 mapping between keys and columns
+> cat(sprintf("foreground: %d DLRGs -> %d Entrez IDs | background A (expressed): %d | background B (LRG list): %d\n",
++             length(fg_sym), length(fg), length(uni_A), length(uni_B)))
+foreground: 56 DLRGs -> 56 Entrez IDs | background A (expressed): 19823 | background B (LRG list): 309
+> stopifnot(length(fg) >= 45, length(uni_B) >= 250)
+> 
+> run_go <- function(ont, universe, tag) {
++   ego <- enrichGO(gene = fg, universe = universe, OrgDb = org.Hs.eg.db, keyType = "ENTREZID", ont = ont,
++                   pAdjustMethod = "BH", qvalueCutoff = 1, pvalueCutoff = 1, readable = TRUE)
++   df <- as.data.frame(ego); df$background <- tag; df$n_universe <- length(universe)
++   write.csv(df, file.path(OUT, sprintf("M4b_GO_%s_%s.csv", ont, tag)), row.names = FALSE)
++   cat(sprintf("GO %s [%s]: %d terms tested, %d with q < 0.05\n", ont, tag, nrow(df), sum(df$p.adjust < 0.05)))
++   df
++ }
+> for (ont in c("BP", "CC", "MF")) { run_go(ont, uni_A, "expressed"); run_go(ont, uni_B, "LRGlist") }
+GO BP [expressed]: 1026 terms tested, 13 with q < 0.05
+GO BP [LRGlist]: 474 terms tested, 0 with q < 0.05
+GO CC [expressed]: 135 terms tested, 15 with q < 0.05
+GO CC [LRGlist]: 107 terms tested, 0 with q < 0.05
+GO MF [expressed]: 199 terms tested, 21 with q < 0.05
+GO MF [LRGlist]: 110 terms tested, 0 with q < 0.05
+> 
+> run_kegg <- function(universe, tag) {
++   ek <- enrichKEGG(gene = fg, universe = universe, organism = "hsa", keyType = "kegg",
++                    pAdjustMethod = "BH", qvalueCutoff = 1, pvalueCutoff = 1)
++   df <- as.data.frame(ek); df$background <- tag
++   # BH over all pathways that were tested (>= 1 foreground gene); identical to clusterProfiler's own column
++   df$q_BH_recheck <- p.adjust(df$pvalue, "BH")
++   write.csv(df, file.path(OUT, sprintf("M4b_KEGG_%s.csv", tag)), row.names = FALSE)
++   cat(sprintf("KEGG [%s]: %d pathways tested, %d with q < 0.05 (max |q - q_recheck| = %.2g)\n",
++               tag, nrow(df), sum(df$p.adjust < 0.05), if (nrow(df)) max(abs(df$p.adjust - df$q_BH_recheck)) else 0))
++   df
++ }
+> kA <- run_kegg(uni_A, "expressed"); kB <- run_kegg(uni_B, "LRGlist")
+Reading KEGG annotation online: "https://rest.kegg.jp/link/hsa/pathway"...
+Reading KEGG annotation online: "https://rest.kegg.jp/list/pathway/hsa"...
+Error in load(d, envir = get_cache()): empty (zero-byte) input file
+In addition: Warning message:
+In file(file, "rt") :
+  URL 'https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages/md5.txt': status was 'SSL connect error'
+Called from: load(d, envir = get_cache())
+Browse[1]> write.csv(kA, file.path(OUT, "M4b_KEGG_S4_BH_recheck.csv"), row.names = FALSE)
+Error during wrap-up: object not found'kA'
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+Browse[1]> cat("KEGG release used:", format(Sys.Date()), "(KEGG REST, hsa)\n")
+KEGG release used: 2026-12-08 (KEGG REST, hsa)
+Browse[1]> cat("M4b done\n")
+M4b done

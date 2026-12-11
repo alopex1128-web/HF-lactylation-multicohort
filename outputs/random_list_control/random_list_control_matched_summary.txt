@@ -1,0 +1,9 @@
+Summary of the 200 expression- and variance-matched random gene lists (random_list_control_matched.csv; script 16b).
+The run log of script 16b is split into two segments (lists 1 to 100 and 101 to 200); the segment summaries printed at the end of each log segment are not final. This file and the CSV are the final result.
+
+Discovery cohort, fully nested cross-validation: n = 200, mean 0.9691, SD 0.0073, range 0.9444 to 0.9859, lists at or above the curated list: 67 of 200
+GSE5406: n = 200, mean 0.8873, SD 0.0762, range 0.5973 to 0.9842, lists at or above the curated list: 12 of 200
+GSE116250, DCM versus non-failing: n = 200, mean 0.8704, SD 0.1038, range 0.5290 to 1.0000, lists at or above the curated list: 31 of 200
+
+Curated list (run 0 of the same script): discovery 0.9721, GSE5406 0.9652, GSE116250 DCM 0.9768.
+Lists: 200; genes per list: [308]; lists with any curated LRG: 0
