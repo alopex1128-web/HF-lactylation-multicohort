@@ -77,4 +77,3 @@ colnames(expr) <- paste0("S", seq_len(ncol(expr)) - 1)
 out <- data.table(V1 = rownames(expr), as.data.table(round(expr, 6)))
 fwrite(out, file.path(DIR, "data", "gse57338_expr_sym_M1.csv.gz"))
 cat("\nExported data/gse57338_expr_sym_M1.csv.gz; script 12 can be run with MATRIX_FILE set to this file and LIST_MODE = \"exact\"\n")
-# 注：部分内容可能由AI生成
