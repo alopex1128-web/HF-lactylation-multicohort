@@ -67,3 +67,6 @@ Each script is self-contained and idempotent. Set the `DIR` variable at the top 
 ## Citation
 
 If you use this code, please cite the paper and the underlying public resources (GEO, eQTLGen, HERMES/GWAS Catalog, eQTL Catalogue, GTEx).
+
+## License
+MIT
