@@ -33,10 +33,11 @@ R 4.6.1 was used for the main pipeline runs (scripts 01 to 11) and for the fully
 scripts/     numbered R scripts (see table below)
 inputs/      small input files: the 332-gene list, sample labels and order of the discovery cohort,
              the per-variant MR instrument table (S10_MR_instruments.csv), and the GTEx v8 left-ventricle
-             eQTL export (hits_heart_lv.tsv, 36 MB, downloaded from the GTEx Portal)
+             eQTL export (hits_heart_lv.tsv.gz, 36 MB uncompressed, downloaded from the GTEx Portal)
 outputs/     result tables and figures of each re-check, by topic
 run_logs/    console output of the runs that produced the outputs
-data/        archived discovery expression matrix and list files used by scripts 12 to 13 and 23
+data/        archived list files used by scripts 12 to 13 (the archived discovery matrix is not
+             included, see below)
 figures/     figure files written by scripts 21, 22, 24 and 25
 reference/   S1b_DLRGs_main_as_submitted.csv, the DLRG table of the originally submitted version, read by script 11
 ```
@@ -44,6 +45,13 @@ reference/   S1b_DLRGs_main_as_submitted.csv, the DLRG table of the originally s
 Large public data sets are not included: the GEO series matrices (GSE57338, GSE5406, GSE116250), the eight
 single-nucleus h5ad files of the Reichart et al. atlas (CELLxGENE Discover; script 05 uses seven of them, script 17a all eight), and the OpenGWAS and recount3
 resources, which the scripts query directly.
+
+Four derived data files are also not included, because of the file-size limit of the journal: the archived
+discovery expression matrix (`data/gse57338_expr_sym.csv.gz`, 17 MB) and the per-donor pseudobulk counts of
+all genes for cardiomyocytes, fibroblasts and endothelial cells
+(`outputs/single_nucleus/pseudobulk_all_genes/`, 8 MB together). All four are in the repository named above
+at the same paths. The count files are written by script 17c; the matrix used by script 23 is the archived
+one or, when present in `data/`, the one written by script 11.
 
 ## Order of execution
 
@@ -92,6 +100,8 @@ for script 5, on a desktop computer.
 * Scripts 10 to 13 read files from `data/` and `output/` next to the working directory; copy the files of
   `inputs/` into `data/` or set the paths at the top of the script. The discovery expression matrix for script 13
   (`gse57338_expr_sym_M1.csv.gz`) is written by script 11 and is not included.
+* The file `inputs/hits_heart_lv.tsv.gz` must be decompressed to `hits_heart_lv.tsv` before script 08 is
+  run (for example with `gzip -d inputs/hits_heart_lv.tsv.gz`); script 08 reads the uncompressed file.
 * Script 05 needs the file `GEO_data/output/GSE57338_processed.rds`, which script 01 writes when the GEO series matrix
   of GSE57338 is in `GEO_data/`; the file is not included because of its size (46 MB).
 * Working directory: the folder that contains `scripts/`, `inputs/`, `outputs/` and `run_logs/` (for example
