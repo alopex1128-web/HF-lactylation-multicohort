@@ -133,5 +133,3 @@ for script 5, on a desktop computer.
 | Scripts 16 and 16b | Segment summaries in the logs end with a literal `/N` in place of the number of lists; the CSV files are the final result |
 * Scripts 21 and 22 read small tables extracted from the outputs of the main pipeline (`inputs/core_gene_limma_rows.csv`, the limma rows of the ten core genes; `inputs/MCPcounter_scores.csv`; `inputs/Table_S6c_EPIC_summary.csv`); the full limma tables are in the main repository. Scripts 21, 22 and 24 write earlier versions of these panels to `figures/`; the panels used in the article are the base-graphics versions of script 25 (`inputs/panel_redraw/` holds the same tables), in which panel C of Figure 2 is placed below the original panels A and B.
 * Script 23 uses the archived discovery matrix (`data/gse57338_expr_sym.csv.gz`) with the harmonized list; on this matrix the full-cohort screening gives the same 56 DLRGs as the primary matrix. The matrix written by script 11 is used instead when it is present in `data/`. The run log of script 23 is `outputs/sva_sensitivity/sva_sensitivity_runlog.txt`.
-
-> 注：部分内容可能由AI生成
